@@ -30,8 +30,11 @@ class DatabaseClient:
         if self.use_turso:
             import libsql_client
 
+            # `libsql://` usa WebSockets (Hrana), que los servidores actuales de Turso rechazan
+            # con el cliente `libsql-client` (error 400 en el handshake). Por HTTPS funciona.
+            http_url = self.turso_url.replace("libsql://", "https://", 1)
             self._turso_client = libsql_client.create_client_sync(
-                url=self.turso_url,
+                url=http_url,
                 auth_token=self.turso_token,
             )
         else:
