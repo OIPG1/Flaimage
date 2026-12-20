@@ -1,0 +1,21 @@
+# Entorno y secretos
+.env
+.streamlit/secrets.toml
+
+# Bases de datos locales y almacenamiento cifrado
+*.db
+*.db-shm
+*.db-wal
+data/
+encrypted_storage/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db

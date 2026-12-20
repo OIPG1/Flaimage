@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="360" height="96" role="img" aria-label="FLAImage Imagotipo">
+  <defs>
+    <linearGradient id="flaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="8" width="80" height="80" rx="20" fill="url(#bgCard)" stroke="url(#flaGrad)" stroke-width="2.5"/>
+  <!-- Lente / marco generativo -->
+  <circle cx="44" cy="48" r="23" fill="none" stroke="url(#flaGrad)" stroke-width="2.5" stroke-dasharray="105 18"/>
+  <!-- Plumilla de diseno grafico -->
+  <path d="M44 25 L57 50 L44 68 L31 50 Z" fill="url(#flaGrad)" opacity="0.92"/>
+  <circle cx="44" cy="47" r="4.2" fill="#0F172A"/>
+  <line x1="44" y1="51" x2="44" y2="68" stroke="#0F172A" stroke-width="2"/>
+  <!-- Chispa IA -->
+  <path d="M68 20 L70.5 26 L76.5 28.5 L70.5 31 L68 37 L65.5 31 L59.5 28.5 L65.5 26 Z" fill="#38BDF8"/>
+  <!-- Tipografia FLAImage -->
+  <text x="102" y="53" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="36" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+    FLA<tspan fill="url(#flaGrad)">Image</tspan>
+  </text>
+  <text x="104" y="74" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8" letter-spacing="2.2">
+    DESIGN STUDIO · AI LAB
+  </text>
+</svg>
