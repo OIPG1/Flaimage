@@ -21,5 +21,4 @@ venv/
 Thumbs.db
 
 # Documentos de entrega (no se publican)
-docs/*.pdf
-docs/*.docx
+docs/
